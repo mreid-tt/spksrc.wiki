@@ -2,7 +2,7 @@ These steps create an archive that matches the package’s own backup layout exa
 
 ———
 
-### 1. Become root & set paths
+### 1. Set default paths
 ```
 sudo -i
 export NEXTCLOUD_ROOT="/volume1/web/nextcloud"
