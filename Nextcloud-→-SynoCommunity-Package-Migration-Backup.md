@@ -2,7 +2,7 @@ These steps create an archive that matches the package’s own backup layout exa
 
 ———
 
-### 1. Set default paths
+### 1. Define paths (adjust to match your setup)
 ```
 export NEXTCLOUD_ROOT="/volume1/web/nextcloud"
 export NEXTCLOUD_DATA="/volume1/nextcloud/data"
